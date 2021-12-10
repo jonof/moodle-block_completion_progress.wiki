@@ -1,1 +1,1 @@
-Welcome to the moodle-block_completion_progress wiki!
+See [[Notes and common questions|Notes-and-common-questions]] for details on the subtle workings of the block.
