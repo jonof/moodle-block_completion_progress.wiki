@@ -1,6 +1,4 @@
-# Completion Progress block notes and common questions
-
-## Moodle activity completion versus the Completion Progress bar
+# Moodle activity completion versus the Completion Progress bar
 
 The Completion Progress block draws its data from [Moodle's core activity completion system](https://docs.moodle.org/en/Activity_completion). It applies limited additional embellishment to that information.
 
