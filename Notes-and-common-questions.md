@@ -11,7 +11,7 @@ The Completion Progress block draws its data from [Moodle's core activity comple
    * ![](https://raw.githubusercontent.com/jonof/moodle/MOODLE_39_STABLE/pix/i/completion-auto-n.png) 'Not completed' and past expected by date = red.
    * ![](https://raw.githubusercontent.com/jonof/moodle/MOODLE_39_STABLE/pix/i/completion-auto-y.png) 'Completed' = green.
    * ![](https://raw.githubusercontent.com/jonof/moodle/MOODLE_39_STABLE/pix/i/completion-auto-pass.png) 'Completed (achieved pass grade)' = green.
-   * ![](https://raw.githubusercontent.com/jonof/moodle/MOODLE_39_STABLE/pix/i/completion-auto-fail.png) 'Completed (did not achieve pass grade)' but failed = red.
+   * ![](https://raw.githubusercontent.com/jonof/moodle/MOODLE_39_STABLE/pix/i/completion-auto-fail.png) 'Completed (did not achieve pass grade)' = red.
 
 Whether a 'submission' exists and what counts as 'graded' is [specially queried](https://github.com/jonof/moodle-block_completion_progress/blob/2021070900/lib.php#L86) only for core Assignment, Workshop, and Quiz activities.
 
