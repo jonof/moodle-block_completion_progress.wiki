@@ -17,3 +17,6 @@ Whether a 'submission' exists and what counts as 'graded' is [specially queried]
 
 Completion Progress relies on activities being sensibly configured, and for other plugins, their code telling the full truth to the Moodle completion system. So if another plugin is lying or leaving out details when it reports completion to Moodle, that should be reported to that plugin's developer because the same lies will be being told in the core 'Activity completion' report.
 
+# Restoring a backup causes instances of the Completion Progress block to be lost
+
+([True as of Moodle 4.3](https://github.com/moodle/moodle/blob/v4.3.0/backup/moodle2/restore_stepslib.php#L4422)) Code in Moodle's restore feature will ignore instances of a block if there is a perfect match in the course with another block of the same type and display settings, and if the configuration of the blocks is identical. To avoid this, ensure that each instance of the Completion Progress block in a course has a unique configuration, for instance by giving each a unique alternate title.
