@@ -1,0 +1,5 @@
+This block is maintained by me (Jonathon Fowler) under these conditions:
+
+1. The plugin will be maintained at its current level of functionality for as long as I am employed to support Moodle systems at an organisation that uses this plugin in its Moodle installation. Should my employment situation change in a manner that compromises my ability to maintain the plugin, its ongoing maintenance will first be offered to a trustworthy candidate. If a candidate cannot be secured, this repository will be archived and the plugin delisted from the Moodle plugins database.
+2. The versions of Moodle supported are those listed on the [Moodle HQ developer site](https://moodledev.io/general/releases#version-support) as under "Current security" and "Current stable" release status. Support for defunct Moodle versions is not provided.
+3. Support for new major Moodle releases will be available as my time permits during the interval from the new major version's first release up to the first minor release. There is no guarantee a plugin update will be available at time of the new major version's release.
